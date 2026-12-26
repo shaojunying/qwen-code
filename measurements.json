@@ -1,0 +1,408 @@
+{
+  "head": "ecb4e225ece8f1c2d8a27e4fcfb91c665a59700c",
+  "base": "d198001c217a5847014a6591c5bc10c0f0c57630",
+  "runtime": "Node 24.11.1, Playwright 1.61.1, Chromium, Web Shell Vite preview",
+  "localDaemonWithFakeModel": {
+    "replay": [
+      {
+        "events": 39,
+        "childRequests": 2,
+        "readFile": true,
+        "childToolRows": 0,
+        "turns": 3,
+        "newOrigins": 2,
+        "newUnresolved": 0,
+        "limit": 1,
+        "pages": 16,
+        "partialCount": 5,
+        "afterCollapse": 2,
+        "notifications": 1
+      }
+    ],
+    "widths": [
+      {
+        "width": 390,
+        "text": "Turn 1",
+        "rendered": 34,
+        "required": 34,
+        "title": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call",
+        "a11y": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call"
+      },
+      {
+        "width": 479,
+        "text": "Turn 1",
+        "rendered": 34,
+        "required": 34,
+        "title": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call",
+        "a11y": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call"
+      },
+      {
+        "width": 480,
+        "text": "Workflow · Turn 1",
+        "rendered": 95,
+        "required": 95,
+        "title": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call",
+        "a11y": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call"
+      }
+    ],
+    "fold": [
+      {
+        "badges": [
+          "Workflow · Turn 1",
+          "Workflow · Turn 1"
+        ],
+        "title": "Workflow · Turn 1 — Parent call ID: dwbg-workflow-call",
+        "reads": 2,
+        "beforeFold": 2,
+        "errors": []
+      }
+    ]
+  },
+  "syntheticPages": {
+    "replay": [
+      {
+        "tag": "result-first",
+        "order": [
+          "tool_call_update",
+          "tool_call"
+        ],
+        "turn": 1,
+        "sources": [
+          "one-tool_result",
+          "two-assistant"
+        ],
+        "unresolved": [
+          "req:child",
+          "tool:read"
+        ]
+      },
+      {
+        "tag": "result-first-closed",
+        "order": [
+          "tool_call_update",
+          "tool_call",
+          "tool_call_update"
+        ],
+        "turn": 1,
+        "sources": [
+          "one-tool_result",
+          "two-assistant",
+          "two-tool_result"
+        ],
+        "unresolved": [
+          "req:child",
+          "tool:read"
+        ]
+      },
+      {
+        "tag": "duplicate",
+        "order": [
+          "tool_call",
+          "tool_call_update",
+          "tool_call",
+          "tool_call_update"
+        ],
+        "turn": 1,
+        "sources": [
+          "one-assistant",
+          "one-tool_result",
+          "two-assistant",
+          "two-tool_result"
+        ],
+        "unresolved": [
+          "req:child",
+          "tool:read"
+        ]
+      },
+      {
+        "tag": "other-id",
+        "order": [
+          "tool_call_update"
+        ],
+        "turn": 1,
+        "sources": [
+          "one-tool_result"
+        ],
+        "unresolved": [
+          "req:child",
+          "tool:read"
+        ]
+      },
+      {
+        "tag": "unrelated-tail",
+        "order": [
+          "tool_call",
+          "tool_call_update"
+        ],
+        "turn": 2,
+        "sources": [
+          "two-assistant",
+          "two-tool_result"
+        ],
+        "request": 2,
+        "tool": 2,
+        "unresolved": []
+      },
+      {
+        "tag": "normal",
+        "order": [
+          "tool_call",
+          "tool_call_update"
+        ],
+        "turn": 1,
+        "sources": [
+          "one-assistant",
+          "two-tool_result"
+        ],
+        "request": 1,
+        "tool": 1,
+        "unresolved": []
+      },
+      {
+        "tag": "lifecycle",
+        "order": [
+          "tool_call_update",
+          "tool_call",
+          "tool_call_update"
+        ],
+        "turn": 2,
+        "sources": [
+          "two-assistant",
+          "two-tool_result"
+        ],
+        "request": 2,
+        "tool": 2,
+        "unresolved": []
+      }
+    ],
+    "widths": [
+      {
+        "width": 390,
+        "rendered": 34,
+        "required": 34,
+        "label": "Turn 1",
+        "title": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "a11y": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "errors": []
+      },
+      {
+        "width": 479,
+        "rendered": 34,
+        "required": 34,
+        "label": "Turn 1",
+        "title": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "a11y": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "errors": []
+      },
+      {
+        "width": 480,
+        "rendered": 95,
+        "required": 95,
+        "label": "Workflow · Turn 1",
+        "title": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "a11y": "Workflow · Turn 1 — Parent call ID: batch-east",
+        "errors": []
+      }
+    ],
+    "browser": [
+      {
+        "kind": "collision",
+        "snapshot": [
+          {
+            "key": "req:worker",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "req:earlier",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "req:later",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "distinct",
+        "snapshot": [
+          {
+            "key": "req:worker",
+            "goal": "local",
+            "grouped": "true",
+            "badge": null
+          },
+          {
+            "key": "req:earlier",
+            "goal": "Workflow · Turn 1",
+            "grouped": null,
+            "badge": "Workflow · Turn 1 — Parent call ID: call_0"
+          },
+          {
+            "key": "req:later",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: call_1"
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "literal",
+        "snapshot": [
+          {
+            "key": "req:worker",
+            "goal": "local",
+            "grouped": "true",
+            "badge": null
+          },
+          {
+            "key": "req:earlier",
+            "goal": "Workflow · Turn 1",
+            "grouped": null,
+            "badge": "Workflow · Turn 1 — Parent call ID: call_0"
+          },
+          {
+            "key": "req:later",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: call_0:2"
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "result-first",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "tool:read",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "result-first-closed",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "tool:read",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "duplicate",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "tool:read",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "normal",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Workflow · Turn 1",
+            "grouped": null,
+            "badge": "Workflow · Turn 1 — Parent call ID: batch-east"
+          },
+          {
+            "key": "tool:read",
+            "goal": "Workflow · Turn 1",
+            "grouped": null,
+            "badge": "Workflow · Turn 1 — Parent call ID: batch-east"
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "lifecycle",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: batch-east"
+          },
+          {
+            "key": "tool:read",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: batch-east"
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "other-id",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          },
+          {
+            "key": "tool:read",
+            "goal": "Parent call not located",
+            "grouped": null,
+            "badge": null
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "unrelated-tail",
+        "snapshot": [
+          {
+            "key": "req:child",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: batch-east"
+          },
+          {
+            "key": "tool:read",
+            "goal": "Workflow · Turn 2",
+            "grouped": null,
+            "badge": "Workflow · Turn 2 — Parent call ID: batch-east"
+          }
+        ],
+        "errors": []
+      }
+    ]
+  }
+}

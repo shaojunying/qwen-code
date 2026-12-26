@@ -1,0 +1,2155 @@
+{
+  "collision": [
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one"
+            ],
+            "segmentId": "one:0"
+          },
+          "qwen.session.recordId": "one"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-request"
+            ]
+          },
+          "qwen.session.recordId": "one-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_0",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-launch"
+            ]
+          },
+          "qwen.session.recordId": "one-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two"
+            ],
+            "segmentId": "two:0"
+          },
+          "qwen.session.recordId": "two"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-request"
+            ]
+          },
+          "qwen.session.recordId": "two-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_0:2",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "rawCallId": "call_0",
+            "sourceRecordIds": [
+              "two-launch"
+            ]
+          },
+          "qwen.session.recordId": "two-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_0",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-result"
+            ]
+          },
+          "qwen.session.recordId": "one-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_0:2",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-result"
+            ]
+          },
+          "qwen.session.recordId": "two-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0#1",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "worker"
+            ]
+          },
+          "qwen.session.recordId": "worker"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "next"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three"
+            ],
+            "segmentId": "three:0"
+          },
+          "qwen.session.recordId": "three"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0#2",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "earlier"
+            ]
+          },
+          "qwen.session.recordId": "earlier"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0:2#3",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "later"
+            ]
+          },
+          "qwen.session.recordId": "later"
+        }
+      }
+    }
+  ],
+  "distinct": [
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one"
+            ],
+            "segmentId": "one:0"
+          },
+          "qwen.session.recordId": "one"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-request"
+            ]
+          },
+          "qwen.session.recordId": "one-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_0",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-launch"
+            ]
+          },
+          "qwen.session.recordId": "one-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two"
+            ],
+            "segmentId": "two:0"
+          },
+          "qwen.session.recordId": "two"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-request"
+            ]
+          },
+          "qwen.session.recordId": "two-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_1",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-launch"
+            ]
+          },
+          "qwen.session.recordId": "two-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_0",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-result"
+            ]
+          },
+          "qwen.session.recordId": "one-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-result"
+            ]
+          },
+          "qwen.session.recordId": "two-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_1#1",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "worker"
+            ]
+          },
+          "qwen.session.recordId": "worker"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "next"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three"
+            ],
+            "segmentId": "three:0"
+          },
+          "qwen.session.recordId": "three"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0#2",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "earlier"
+            ]
+          },
+          "qwen.session.recordId": "earlier"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_1#3",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "later"
+            ]
+          },
+          "qwen.session.recordId": "later"
+        }
+      }
+    }
+  ],
+  "duplicate": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-assistant"
+            ]
+          },
+          "qwen.session.recordId": "one-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result one"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "one-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "lifecycle": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "_meta": {
+          "toolLifecycle": {
+            "v": 1,
+            "kind": "tool",
+            "phase": "started",
+            "executionStatus": "running",
+            "startedAt": 1,
+            "executionId": "exec",
+            "sessionId": "550e8400-e29b-41d4-a716-446655440000",
+            "callId": "batch-east",
+            "toolName": "workflow"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "literal": [
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one"
+            ],
+            "segmentId": "one:0"
+          },
+          "qwen.session.recordId": "one"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-request"
+            ]
+          },
+          "qwen.session.recordId": "one-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_0",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-launch"
+            ]
+          },
+          "qwen.session.recordId": "one-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two"
+            ],
+            "segmentId": "two:0"
+          },
+          "qwen.session.recordId": "two"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s########0",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-request"
+            ]
+          },
+          "qwen.session.recordId": "two-request"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_0:2",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-launch"
+            ]
+          },
+          "qwen.session.recordId": "two-launch"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_0",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-result"
+            ]
+          },
+          "qwen.session.recordId": "one-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_0:2",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "{}"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-result"
+            ]
+          },
+          "qwen.session.recordId": "two-result"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0:2#1",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "worker"
+            ]
+          },
+          "qwen.session.recordId": "worker"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "next"
+        },
+        "_meta": {
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three"
+            ],
+            "segmentId": "three:0"
+          },
+          "qwen.session.recordId": "three"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0#2",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "earlier"
+            ]
+          },
+          "qwen.session.recordId": "earlier"
+        }
+      }
+    },
+    {
+      "v": 1,
+      "type": "session_update",
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "promptId": "s#workflow-agent-0123456789abcdef-call_0:2#3",
+            "status": "ok"
+          },
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "later"
+            ]
+          },
+          "qwen.session.recordId": "later"
+        }
+      }
+    }
+  ],
+  "normal": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-assistant"
+            ]
+          },
+          "qwen.session.recordId": "one-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "other-id": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result one"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "one-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "unrelated",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "unrelated",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "result-first-closed": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result one"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "one-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "result-first": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result one"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "one-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ],
+  "unrelated-tail": [
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "one"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-user"
+            ],
+            "segmentId": "one-user:0"
+          },
+          "qwen.session.recordId": "one-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "unrelated",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result one"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "one-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "one-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "two"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-user"
+            ],
+            "segmentId": "two-user:0"
+          },
+          "qwen.session.recordId": "two-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "batch-east",
+        "status": "in_progress",
+        "title": "workflow",
+        "content": [],
+        "locations": [],
+        "kind": "other",
+        "rawInput": {},
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-assistant"
+            ]
+          },
+          "qwen.session.recordId": "two-assistant"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "batch-east",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "result two"
+            }
+          }
+        ],
+        "_meta": {
+          "toolName": "workflow",
+          "provenance": "builtin",
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "two-tool_result"
+            ]
+          },
+          "qwen.session.recordId": "two-tool_result"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "user_message_chunk",
+        "content": {
+          "type": "text",
+          "text": "three"
+        },
+        "_meta": {
+          "timestamp": 1783814400000,
+          "qwenTranscript": {
+            "sourceRecordIds": [
+              "three-user"
+            ],
+            "segmentId": "three-user:0"
+          },
+          "qwen.session.recordId": "three-user"
+        },
+        "timestamp": 1783814400000
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "agent_message_chunk",
+        "content": {
+          "type": "text",
+          "text": ""
+        },
+        "_meta": {
+          "qwen.session.recordId": "child",
+          "timing": {
+            "kind": "request",
+            "durationMs": 17,
+            "subagentId": "workflow-agent-0123456789abcdef-batch-east"
+          }
+        }
+      }
+    },
+    {
+      "type": "session_update",
+      "v": 1,
+      "data": {
+        "sessionUpdate": "tool_call",
+        "toolName": "read_file",
+        "toolCallId": "read",
+        "title": "Read",
+        "status": "completed",
+        "_meta": {
+          "parentToolCallId": "batch-east",
+          "agent": {
+            "kind": "subagent",
+            "depth": 1,
+            "agentName": "/root/workflow"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 # Workflow origins · author-side UI verification for QwenLM/qwen-code #20964
 
-[PR](https://github.com/QwenLM/qwen-code/pull/20964) · [Head `ecb4e225ece8f1c2d8a27e4fcfb91c665a59700c`](https://github.com/QwenLM/qwen-code/commit/ecb4e225ece8f1c2d8a27e4fcfb91c665a59700c) · [Base `d198001c217a5847014a6591c5bc10c0f0c57630`](https://github.com/QwenLM/qwen-code/commit/d198001c217a5847014a6591c5bc10c0f0c57630)
+[PR](https://github.com/QwenLM/qwen-code/pull/20964) · [Head `5cf76083bbfa1540c9fa7ad8715948477985b1bf`](https://github.com/QwenLM/qwen-code/commit/5cf76083bbfa1540c9fa7ad8715948477985b1bf) · [Base `a44af87b624824315dc6653a616a0b1cfccf7208`](https://github.com/QwenLM/qwen-code/commit/a44af87b624824315dc6653a616a0b1cfccf7208)
 
-26 December 2026 · Web Shell · Chromium, Playwright 1.61.1, Node 24.11.1, Linux. Local author-side evidence for [the closeout request](https://github.com/QwenLM/qwen-code/pull/20964#issuecomment-8089131276). Independent reviewer verification and hosted CI remain separate. No maintainer verdict is implied.
+26 December 2026, 23:23 Beijing · Web Shell · Chromium, Playwright 1.61.1, Node 24.11.1, Linux. Local author-side evidence for [the closeout request](https://github.com/QwenLM/qwen-code/pull/20964#issuecomment-8089131276). Independent reviewer verification and hosted CI remain separate. No maintainer verdict is implied.
 
-The checkout was detached at the full head above. The Vite production preview reused the build from the same Git tree (`2ec6ff7ae5cd730ce65a16802c9db18bb70c2a1f`). No tracked source edits were made. [Measurements and assertion outputs](measurements.json) distinguish the two environments below.
+This rerun follows the main sync required by #22592. The PR patch was byte-identical before and after the sync. [Previous evidence for ecb4e225](https://github.com/shaojunying/qwen-code/blob/4a050ace55f2a2d87c8f3f0da44738656fd6d7b9/README.md).
+
+The checkout was detached at the full head above. The Vite production preview reused the build from the same Git tree (`5625300a49cae17dd7d70130354e5d188ef540a8`). No tracked source edits were made. [Measurements and assertion outputs](measurements.json) distinguish the two environments below.
 
 ## Live daemon, local deterministic model
 
@@ -52,4 +54,4 @@ For a repeatable browser replay of the ten controlled cases, copy [the additiona
 WEB_SHELL_E2E_USE_PREVIEW=1 ../../node_modules/.bin/playwright test --project=chromium workflow-origin-evidence.spec.ts --workers=1
 ```
 
-The focused suites passed 177 ACP tests, 42 server paging tests and 65 Web Shell tests. All ten controlled sequences passed projection/layout checks and the browser driver. The three list-width checks also passed with the repository's synthetic scenario. The extra spec replays the controlled cases only. The live-daemon arm used a local extension of the [background workflow integration scenario](https://github.com/QwenLM/qwen-code/blob/ecb4e225ece8f1c2d8a27e4fcfb91c665a59700c/integration-tests/cli/daemon-workflow-background.test.ts) following the steps above.
+The focused suites passed 177 ACP tests, 42 server paging tests and 65 Web Shell tests. All ten controlled sequences passed projection/layout checks and the browser driver. The three list-width checks also passed with the repository's synthetic scenario. The extra spec replays the controlled cases only. The live-daemon arm used a local extension of the [background workflow integration scenario](https://github.com/QwenLM/qwen-code/blob/5cf76083bbfa1540c9fa7ad8715948477985b1bf/integration-tests/cli/daemon-workflow-background.test.ts) following the steps above.

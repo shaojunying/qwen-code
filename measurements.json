@@ -1,6 +1,6 @@
 {
-  "head": "5cf76083bbfa1540c9fa7ad8715948477985b1bf",
-  "base": "a44af87b624824315dc6653a616a0b1cfccf7208",
+  "head": "34f451496029688290cf4f4c891b70e04940e619",
+  "base": "74ad98968424b755d5185f4ab3569c5f26e5856d",
   "runtime": "Node 24.11.1, Playwright 1.61.1, Chromium, Web Shell Vite preview",
   "localDaemonWithFakeModel": {
     "replay": [
